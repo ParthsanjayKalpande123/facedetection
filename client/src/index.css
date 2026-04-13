@@ -1,0 +1,127 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color-scheme: dark;
+  color: #eaf0ff;
+  background: #080d18;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #16223d 0%, #080d18 60%);
+}
+
+a { color: #7fb7ff; }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.2rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b1324;
+  border-bottom: 1px solid #20304e;
+  padding: 0.9rem 1.2rem;
+}
+
+.navbar nav { display: flex; gap: 1rem; }
+.brand { font-weight: 800; }
+
+.card {
+  background: #111a2d;
+  border: 1px solid #28385b;
+  border-radius: 12px;
+  padding: 1.2rem;
+}
+
+.auth-card, .thank-you-card {
+  max-width: 520px;
+  margin: 3rem auto;
+}
+
+.form-grid { display: grid; gap: 0.8rem; }
+
+input {
+  background: #090f1d;
+  color: #eaf0ff;
+  border: 1px solid #2a3b60;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.btn {
+  border: none;
+  background: #2f7df6;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+}
+
+.btn-secondary { background: #33415f; }
+.btn-danger { background: #cc3e44; }
+.nav-link-btn { margin-left: 0.5rem; }
+
+.table-wrap { overflow-x: auto; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td {
+  border-bottom: 1px solid #29395f;
+  text-align: left;
+  padding: 0.65rem 0.4rem;
+}
+
+.stats-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.8rem;
+}
+
+.stats-grid article {
+  background: #0b1324;
+  border: 1px solid #2b3e65;
+  border-radius: 8px;
+  padding: 0.65rem;
+}
+
+.chart-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.chart-card {
+  background: #0b1324;
+  border: 1px solid #2b3e65;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.camera-wrap {
+  margin-top: 1rem;
+  border: 1px solid #2b3e65;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.camera-feed {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.hidden { display: none; }
+.btn-row { margin-top: 0.8rem; }
+.guideline { color: #94b3e5; }
+.error-text { color: #ff8484; }
+.success-text { color: #67e39c; }
+.center-msg { text-align: center; margin-top: 2rem; }
